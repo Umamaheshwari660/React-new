@@ -1,25 +1,3 @@
-// import React from "react";
-// import Slideshow from "../Slideshow/Slideshow";
-// import Movielist from "../Movielist/Movielist";
-// // import TrendingMovies from "../TrendingMovies/TrendingMovies";
-// // import TrendingMovies from "../TrendingMovies/TrendingMovies";
-// // import MovieList from "../MovieCard/MovieCard";
-// // import Footer from "../Footer/Footer"
-// // import Footer from '../Footer/Footer';
-
-// const Home = () => {
-//   return (
-//     <>
-//       <Slideshow />
-//       {/* <TrendingMovies/> */}
-//       <Movielist />
-//       {/* <Footer /> */}
-//     </>
-//   );
-// };
-
-// export default Home;
-
 
 
 import React from "react";
