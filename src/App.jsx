@@ -1,72 +1,47 @@
-
-
-// // import React from "react";
-// // import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-// // import MovieDetail from "./components/MovieDetail/MovieDetail";
-// // import Home from "./components/Home/Home"; 
-
-// // const App = () => {
-// //   return (
-// //     <Router>
-// //       <Routes>
-// //         <Route path="/" element={<Home />} /> {/* ✅ Wrap slideshow + movie list */}
-// //         <Route path="/movie/:id" element={<MovieDetail />} />
-// //       </Routes>
-// //     </Router>
-// //   );
-// // };
-
-// // export default App;
-
-
-
-// import React from "react";
-// import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-// import MovieDetail from "./components/MovieDetail/MovieDetail";
-// import Home from "./components/Home/Home";
-// import Footer from "./components/Footer/Footer";  // import your Footer component
-
-// const App = () => {
-//   return (
-//     <Router>
-//       {/* Your main content */}
-//       <Routes>
-//         <Route path="/" element={<Home />} /> {/* Home page */}
-//         <Route path="/movie/:id" element={<MovieDetail />} /> {/* Movie detail page */}
-//       </Routes>
-
-//       {/* Footer appears on all pages */}
-//       <Footer />
-//     </Router>
-//   );
-// };
-
-// export default App;
-
-
-// src/App.jsx
-
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import MovieDetail from "./components/MovieDetail/MovieDetail";
 import Home from "./components/Home/Home";
 import Footer from './components/Footer/Footer';
-import Header from './components/Header/Header';
-
+import TrendingMovies from "./components/TrendingMovies/TrendingMovies";
+import Header from "./components/Header/Header"; 
+import ViewAll from "./components/ViewAll/ViewAll"; 
+import "./App.css";
 
 const App = () => {
   return (
     <Router>
-        <Header />
-      <Routes>
-        <Route path="/" element={<Home />} />        {/* Home page */}
-        <Route path="/movie/:id" element={<MovieDetail />} /> {/* Movie detail */}
-      </Routes>
+      <Header />
 
-     
-     <Footer />
+      <Routes>
+        <Route path="/" element={<Home />} />
+           <Route path="/" element={<TrendingMovies />} />
+        <Route path="/movies" element={<ViewAll />} /> 
+
+        <Route path="/tv" element={<TVSeries />} />
+      </Routes>
+        <Footer />
     </Router>
   );
 };
 
+// Keep or replace these with real components later
+// const Home = () => <div className="page"><h2>Home Page</h2></div>;
+const TVSeries = () => (
+  <div className="page">
+    <div className="banner">
+      <h2>TV Series Page</h2>
+    </div>
+    <div className="search-container">
+      <input className="search-input" placeholder="Search TV Series" />
+      <button className="search-icon"><FaSearch /></button>
+    </div>
+  </div>
+);
+
 export default App;
+
+
+
+
+

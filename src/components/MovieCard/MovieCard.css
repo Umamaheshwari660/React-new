@@ -1,7 +1,7 @@
 .movie-card {
   position: relative;
   cursor: pointer;
-  border: 1px solid #000;
+  /* border: 1px solid #000;  */
 }
 
 .movie-card img {
@@ -24,7 +24,7 @@
   font-size: 2rem;
   border-radius: 10px;
   transition: opacity 0.3s;
-  border: 3px solid #b81d1d;
+  /* border: 3px solid #b81d1d; */
  
 }
 .movie-card:hover .overlay {
@@ -42,12 +42,13 @@
   /* bottom: 10px; */
   width: 100%;
   text-align: center;
-  
-  color: #de1515;
+  font-size: xx-small;
+  font-style: italic;  
+  color: #0f0f0f;
   font-size: 2rem;
   padding: 0 4px; /* some padding if title is long */
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
-  border: 1px solid #44db42;
+  /* border: 1px solid #44db42; */
 }
 
 

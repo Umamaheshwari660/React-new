@@ -8,9 +8,6 @@ const MovieCard = ({ movie }) => {
   return (
 
 
-
-
-
     
     <div className="movie-card" onClick={() => navigate(`/movie/${movie.id}`)}>
       <img src={movie.image}  />

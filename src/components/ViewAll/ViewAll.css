@@ -1,0 +1,53 @@
+.page {
+  padding: 20px;
+  color: white;
+  /* border: 1px solid #e01919; */
+}
+.banner {
+    border: 1px solid #000;
+  /* background-color: #111; */
+  /* padding: 20px; */
+  margin-bottom: 20px;
+  border-radius: 8px;
+  height: 200px;
+  background: url('https://tmovies-blush.vercel.app/assets/footer-bg-efda21a6.webp') no-repeat center center/cover;
+  
+}
+.banner h2 {
+  margin-bottom: 16px;
+  font-size: 28px;
+  color: #e50914;
+  text-align: center; 
+}
+
+.search-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+   width: 350px;
+  margin: 0 auto;
+  
+}
+.search-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  /* border: none; */
+}
+.search-icon {
+  background-color: #e50914;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.search-icon {
+  background-color: #e50914;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+

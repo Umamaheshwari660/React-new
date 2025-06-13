@@ -1,0 +1,27 @@
+.trending-container {
+  padding: 20px;
+}
+
+.trending-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.trending-header h2 {
+  font-size: 24px;
+  color: #fff;
+ 
+}
+
+.view-all {
+  padding: 8px 16px;
+  background-color: #07daf2;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold; 
+ 
+}
