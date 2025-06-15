@@ -7,7 +7,7 @@ const MovieDetail = () => {
   const { id } = useParams();
   const movie = movies.find((m) => m.id === parseInt(id));
 
-  if (!movie) return <div>Movie not found</div>;
+  // if (!movie) return <div>Movie not found</div>;
 
   return (
     <div className="movie-detail">

@@ -100,7 +100,7 @@ const Header = ({ currentTheme, onThemeChange }) => {
       <nav className="nav-links">
         <NavLink to="/" className={({ isActive }) => isActive ? 'nav-item active' : 'nav-item'}>Home</NavLink>
         <NavLink to="/movies" className={({ isActive }) => isActive ? 'nav-item active' : 'nav-item'}>Movies</NavLink>
-        <NavLink to="/tv" className={({ isActive }) => isActive ? 'nav-item active' : 'nav-item'}>TV Series</NavLink>
+        <NavLink to="/tvseries" className={({ isActive }) => isActive ? 'nav-item active' : 'nav-item'}>TV Series</NavLink>
 
         <div className="theme-switcher-container">
           <button className="theme-toggle-button" onClick={toggleDropdown}>
