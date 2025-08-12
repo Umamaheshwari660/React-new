@@ -1,0 +1,82 @@
+/* src/components/TopRated/TopRated.css */
+
+/* TopRated Section */
+
+.toprated-scroll-container {
+  overflow-x: auto;
+  padding: 20px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.toprated-heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.toprated-movie-list {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+}
+
+
+
+/* Popular section */
+
+.popularsection-scroll-container {
+  overflow-x: auto;
+  padding: 20px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.popularsection-heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.popularsection-list {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+}
+
+.popularmovie-card {
+  flex: 0 0 calc(20% - 20px);
+  scroll-snap-align: start;
+  min-width: 200px;
+  max-width: 200px;
+}
+
+
+
+/* TvSeries Section */
+.tvseries-scroll-container {
+  overflow-x: auto;
+  padding: 20px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tvseries-heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.tvseries-list {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+}
+
+
+
+
+

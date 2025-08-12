@@ -7,8 +7,8 @@
   justify-content: space-between;
   align-items: center;
   padding: 20px 30px;
-  margin-top: 40px;
-  background-color: #54022c;
+  margin-top: 20px;
+  background-color: #f6f2f4;
   border-radius: 12px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
 }
@@ -17,7 +17,7 @@
 .trending-header2 h2,
 .trending-header3 h2,
 .trending-header4 h2 {
-  color: #fafcfa;
+  color: #161616;
   font-size: 24px;
   font-weight: 600;
   margin: 0;
@@ -26,8 +26,8 @@
 /* View All button style */
 .view-all {
   background-color: transparent;
-  border: 2px solid #f036be;
-  color: #500337;
+  /* border: 2px solid #f036be; */
+  color: #f0eaee;
   padding: 8px 18px;
   border-radius: 30px;
   cursor: pointer;
@@ -36,7 +36,7 @@
 }
 
 .view-all:hover {
-  background-color: #08f95c;
+  background-color: #787778;
   color: rgb(255, 255, 255);
   transform: scale(1.05);
 }

@@ -4,6 +4,7 @@ import "./ViewAll.css";
 import MovieList from "../Movielist/Movielist";
 
 
+
 const ViewAll = () => {
   return (
 
@@ -17,11 +18,13 @@ const ViewAll = () => {
         </div>
       </div>
     </div>
-
-
 <MovieList/>
+
     </>
+
   );
 };
 
 export default ViewAll;
+
+

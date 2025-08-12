@@ -1,138 +1,3 @@
-/* .slideshow {
-  position: relative;
-  width: 100%;
-  height: 1000px;
-  overflow: hidden;
-}
-
-.slideshow img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: opacity 1s ease-in-out;
-}
-
-.caption {
-  position: absolute;
-  bottom: 20px;
-  left: 30px;
-  font-size: 2rem;
-  color: #fff;
-  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
-} */
-
-
-
-/* .slideshow-container {
-  position: relative;
-  width: 100%;
-  height: 90vh;
-  overflow: hidden;
-  color: #fff;
-}
-
-.background-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: brightness(0.4);
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: -1;
-}
-
-.overlay {
-  position: relative;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.content-box {
-  display: flex;
-  gap: 2rem;
-  padding: 2rem;
-  background-color: rgba(0, 0, 0, 0.6);
-  border-radius: 1rem;
-  max-width: 900px;
-  box-shadow: 0 0 20px rgba(0,0,0,0.8);
-}
-
-.poster-img {
-  width: 200px;
-  height: auto;
-  border-radius: 10px;
-}
-
-.movie-info {
-  max-width: 500px;
-}
-
-.movie-info h2 {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-}
-
-.movie-info p {
-  margin-bottom: 1rem;
-  font-size: 1.1rem;
-}
-
-.trailer-btn {
-  padding: 0.8rem 1.5rem;
-  font-size: 1rem;
-  background-color: crimson;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  color: white;
-  transition: background 0.3s;
-} */
-
-/* .trailer-btn:hover {
-  background-color: darkred;
-}
-
-/* Modal Styles */
-/* .modal {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0,0,0,0.9);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 1000;
-}
-
-.modal-content {
-  background: #000;
-  padding: 1rem;
-  border-radius: 8px;
-  width: 80%;
-  max-width: 800px;
-  position: relative;
-}
-
-.close {
-  position: absolute;
-  right: 20px;
-  top: 10px;
-  font-size: 2rem;
-  color: #fff;
-  cursor: pointer;
-} */ 
-
-
-/* body {
-  margin: 0;
-  font-family: 'Segoe UI', sans-serif;
-  transition: background-color 0.3s, color 0.3s;
-} */
 .dark-theme {
   background-color: #111;
   color: #f5f5f5;
@@ -145,7 +10,7 @@
   background-color: #222;
   color: #fff;
   align-items: center;
-  border: 4px solid #95d240;
+  /* border: 4px solid #95d240; */
 }
 
 .logo span {
@@ -419,7 +284,7 @@ body, html {
   right: 0;
   bottom: 0;
   background: rgba(0, 0, 0, 0.5);
-  border: 1px solid #cb1414;
+  /* border: 1px solid #cb1414; */
 }
 
 /* Hero content layout */
@@ -434,7 +299,7 @@ body, html {
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
-  border: 1px solid #000;
+  /* border: 1px solid #000; */
 }
 
 /* Left text content */

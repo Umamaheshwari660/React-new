@@ -1,15 +1,33 @@
-.movie-card {
-  position: relative;
+
+ .movie-card {
+  width: 200px;
   cursor: pointer;
-  /* border: 1px solid #000;  */
-}
-
-.movie-card img {
-  width: 100%;
   border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-.overlay {
+.image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  border: 1px solid #000;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+} 
+
+/* Overlay icon */
+  .overlay {
   position: absolute;
   top: 0;
   left: 0;
@@ -21,34 +39,27 @@
   justify-content: center;
   align-items: center;
   opacity: 0;
-  font-size: 2rem;
-  border-radius: 10px;
+  font-size: 3rem;
   transition: opacity 0.3s;
-  /* border: 3px solid #b81d1d; */
- 
-}
-.movie-card:hover .overlay {
+} 
+
+.image-wrapper:hover .overlay {
   opacity: 1;
 }
-.movie-card .overlay i {
-  font-size: 2rem;
+
+.overlay i {
   color: #f80303;
-  margin-bottom: 8px;
 }
 
-/* Title text at bottom of overlay */
+Title under the image
 .overlay-title {
-  /* position: absolute; */
-  /* bottom: 10px; */
   width: 100%;
   text-align: center;
-  font-size: xx-small;
-  font-style: italic;  
-  color: #0f0f0f;
-  font-size: 2rem;
-  padding: 0 4px; /* some padding if title is long */
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
-  /* border: 1px solid #44db42; */
-}
+  margin-top: 8px;
+  font-size: 14px;
+  font-style: italic;
+  color: #383838;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}  
 
 
