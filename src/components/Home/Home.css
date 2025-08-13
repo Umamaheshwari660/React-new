@@ -8,16 +8,16 @@
   align-items: center;
   padding: 20px 30px;
   margin-top: 20px;
-  background-color: #f6f2f4;
+  background-color: #0e0c0d;
   border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 4px 10px white;
 }
 
 .trending-header1 h2,
 .trending-header2 h2,
 .trending-header3 h2,
 .trending-header4 h2 {
-  color: #161616;
+  color: #efe9e9;
   font-size: 24px;
   font-weight: 600;
   margin: 0;

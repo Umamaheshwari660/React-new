@@ -1,82 +1,141 @@
 /* src/components/TopRated/TopRated.css */
 
 /* TopRated Section */
-
 .toprated-scroll-container {
   overflow-x: auto;
-  padding: 20px;
-  scroll-behavior: smooth;
-  scroll-snap-type: x mandatory;
-  -webkit-overflow-scrolling: touch;
+  white-space: nowrap;
+  padding-bottom: 10px;
 }
 
-.toprated-heading {
-  font-size: 24px;
-  font-weight: bold;
-  margin-bottom: 15px;
+.toprated-scroll-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.toprated-scroll-container::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 4px;
+}
+
+.toprated-scroll-container::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
 }
 
 .toprated-movie-list {
   display: flex;
-  gap: 20px;
-  width: max-content;
+  gap: 15px;
 }
+
 
 
 
 /* Popular section */
-
 .popularsection-scroll-container {
   overflow-x: auto;
-  padding: 20px;
-  scroll-behavior: smooth;
-  scroll-snap-type: x mandatory;
-  -webkit-overflow-scrolling: touch;
+  white-space: nowrap;
+  padding-bottom: 10px;
 }
 
-.popularsection-heading {
-  font-size: 24px;
-  font-weight: bold;
-  margin-bottom: 15px;
+.popularsection-scroll-container::-webkit-scrollbar {
+  height: 8px; /* Scrollbar height */
+}
+
+.popularsection-scroll-container::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 4px;
+}
+
+.popularsection-scroll-container::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
 }
 
 .popularsection-list {
   display: flex;
-  gap: 20px;
-  width: max-content;
+  gap: 15px;
 }
 
-.popularmovie-card {
-  flex: 0 0 calc(20% - 20px);
-  scroll-snap-align: start;
-  min-width: 200px;
-  max-width: 200px;
-}
 
 
 
 /* TvSeries Section */
 .tvseries-scroll-container {
   overflow-x: auto;
-  padding: 20px;
-  scroll-behavior: smooth;
-  scroll-snap-type: x mandatory;
-  -webkit-overflow-scrolling: touch;
+  white-space: nowrap;
+  padding-bottom: 10px;
 }
 
-.tvseries-heading {
-  font-size: 24px;
-  font-weight: bold;
-  margin-bottom: 15px;
+.tvseries-scroll-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.tvseries-scroll-container::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 4px;
+}
+
+.tvseries-scroll-container::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
 }
 
 .tvseries-list {
   display: flex;
-  gap: 20px;
-  width: max-content;
+  gap: 15px;
 }
 
 
 
 
 
+
+/* General page layout */
+.page {
+  padding: 20px;
+  color: white;
+}
+
+/* Banner section */
+.banner {
+  margin-bottom: 20px;
+  border-radius: 8px;
+  height: 200px;
+  background: url('https://tmovies-blush.vercel.app/assets/footer-bg-efda21a6.webp')
+    no-repeat center center / cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Banner heading */
+.banner h2 {
+  margin-bottom: 16px;
+  font-size: 28px;
+  color: #e50914;
+  text-align: center;
+}
+
+/* Search container */
+.search-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  width: 350px;
+  margin: 0 auto;
+}
+
+/* Search input styling */
+.search-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* Search button styling */
+.search-icon {
+  background-color: #e50914;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

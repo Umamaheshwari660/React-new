@@ -1,11 +1,3 @@
-/* .movie-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 1rem;
-  padding: 5rem; */
-  /* border: 3px solid red; */
-/* } */
-
 
 .movie-scroll-container {
   overflow-x: auto;

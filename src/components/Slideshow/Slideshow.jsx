@@ -5,7 +5,7 @@ const movies1 = [
   {
     title: 'ISHQ',
     description: '“Ishq” is a feel-good romantic thriller...',
-    backgroundImage: 'https://i.ytimg.com/vi/0gMJTCuR60U/maxresdefault.jpg',
+    backgroundImage: 'https://i.pinimg.com/736x/68/49/d2/6849d2063b210c15290596222569d172.jpg',
     posterImage: 'https://images.filmibeat.com/ph-big/2011/12/ishq_13250487818.jpg',
     trailerUrl: '0Qa2QC0DQp8',
   },

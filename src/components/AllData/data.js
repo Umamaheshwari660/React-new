@@ -7,13 +7,15 @@ export const topRatedMovies = [
     image: "https://wallpapers.com/images/hd/cartoon-krishna-near-waterfall-b77acc0uw7dugkpt.jpg",
     banner: "https://wallpapers.com/images/hd/cartoon-krishna-near-waterfall-b77acc0uw7dugkpt.jpg",
     description: "A romantic thriller starring Nithiin and Nithya Menen.",
+    youtubeTrailerId: "S64j0o9qB6w",
     youtubeTrailerId: "S64j0o9qB6w"
+
   },
   {
     id: 12,
     title: "Bal Ganesh",
     image: "https://i.pinimg.com/736x/8c/99/c2/8c99c255f5235d39c2899f8341bd7fb9.jpg",
-    banner: "https://aiwalls.ai/wp-content/uploads/2023/09/devendert07_little_bal_ganesha_in_green_jungle_32k_uhd_6d2bb121-85b8-4da7-8622-2db19cd9f883_auto_x2_toned_light_ai.jpg",
+    banner: "https://i.ytimg.com/vi/Gvi4uUj9o18/maxresdefault.jpg",
     description: "An action-packed love story featuring Allu Arjun.",
     youtubeTrailerId: "MRLLjyjjXHc"
   },

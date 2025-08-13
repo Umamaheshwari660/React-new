@@ -1,28 +1,51 @@
 
-
-
-import React from "react";
-import { Popular as popularData } from "../AllData/data"; // ✅ Renamed the data import
+import React, { useState } from "react";
+import { FaSearch } from "react-icons/fa";
+import { useLocation } from "react-router-dom";
+import { Popular as popularData } from "../AllData/data"; // ✅ Data import
 import MovieCard from "../MovieCard/MovieCard";
 import "./MovieSections.css";
 
-
 const Popular = () => {
-  return (
-   <>
+  const location = useLocation(); // ✅ Get current route
+  const [search, setSearch] = useState("");
 
-    <div className="popularsection-scroll-container">
-    
-      {/* <h2 className="popularsection-heading">Popular Movies</h2> */}
+  const filteredPopular = popularData.filter((movie) =>
+    movie.title.toLowerCase().includes(search.toLowerCase())
+  );
+
+  return (
+    <div className="popularsection-container">
+      {/* ✅ Show banner + search only if on /popular */}
+      {location.pathname === "/popular" && (
+        <div className="page">
+          <div className="banner">
+            <h2>Popular Movies</h2>
+            <div className="search-container">
+              <input
+                type="text"
+                className="search-input"
+                placeholder="Search movies"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+              />
+              <button className="search-icon">
+                <FaSearch />
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+         {/* Movie List - Scrollable */}
+       <div className="popularsection-scroll-container">
       <div className="popularsection-list">
-   
-        {popularData.map((popular) => (
-          <MovieCard key={popular.id} movie={popular} />
+        {filteredPopular.map((movie) => (
+          <MovieCard key={movie.id} movie={movie} />
         ))}
       </div>
     </div>
-   
-   </>
+    </div>
   );
 };
 

@@ -94,16 +94,6 @@
   transition: background-color 0.3s;
 }
 
-/* .dropdown-item:hover {
-  background-color: rgba(0, 0, 0, 0.1);
-}
-
-.dropdown-item.selected {
-  font-weight: bold;
-  color: #ff4d4d;
-} */
-
-
 .dropdown-item:hover,
 .dropdown-item.selected {
   background-color: rgba(255, 0, 0, 0.1);

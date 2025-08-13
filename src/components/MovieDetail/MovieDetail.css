@@ -3,8 +3,8 @@
   width: 100%;
   height: 1000px; 
   overflow: hidden;
-}
 
+}
 .banner-img {
   width: 100%;
   height: 1000px;
@@ -23,18 +23,16 @@
   max-width: 1300px;
   width: 90%;
   height: 100%;
+  /* background: rgba(16, 15, 15, 0.5); dark overlay */
+  z-index: 2;
 }
-
 .left .poster-img {
   width: 250px;
-  border-radius: 10px;
-  
+  border-radius: 10px;  
 }
-
 .right {
   max-width: 600px;
 }
-
 .right h1 {
   font-size: 2.5rem;
   margin-bottom: 0.5rem;
@@ -42,45 +40,141 @@
 
 .right .genre {
   font-style: italic;
-  color: #ddd;
+  color: #111010;
   margin-bottom: 1rem;
+  font-size: 50px;
 }
 
 .right .description {
   margin-bottom: 1rem;
   line-height: 1.4;
+  font-size: 30px;
+  font-weight: bolder;
 }
 
 .right h2 {
   font-size: 1.5rem;
   margin-top: 1rem;
+  color: #151515; /* change to your preferred color */
+  font-weight: bolder;
 }
 
 .casts {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
+      
 }
-
 .casts p {
-  background: rgba(255, 255, 255, 0.2);
+  background: rgb(247, 98, 187);
   padding: 0.5rem 1rem;
   border-radius: 20px;
+  font-size: 20px;
 }
+
 
 .trailer {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 100px;
+  flex-direction: column; 
+  align-items: flex-start; 
+  gap: 1px; 
+  width: 60%;
+  border-radius: 20px;
+  padding: 10px; 
+  height: auto; 
+  font-size: 30px;
+  font-weight: bolder;
   
+  margin-top: -50px; 
+
+}
+.trailer h2 {
+  margin: 0; 
+  padding: 0;
+}
+.trailer iframe {
+  width: 100%;
+  height: 500px;
+  border-radius: 10px;
+}
+.video-frame {
+  width:70%;
+  height: 500px;
+  /* border-radius: 10px; */
+  box-shadow: 0 4px 12px rgba(249, 244, 244, 0.2);
+  border: none;
+  
+}  
+
+/* ✅ Full banner dark overlay */
+.movie-detail .banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(65, 65, 65, 0.5); /* dark overlay */
+  z-index: 1;
 }
 
-.video-frame {
-  width: 70%;
+
+
+/* ✅ 3D Rotating Text */
+
+.trailer-with-text {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 50px;
+}
+
+.trailer {
+  flex: 3;
+}
+
+.trailer iframe {
+  width: 100%;
   height: 500px;
   border-radius: 16px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
   border: none;
-  
-}  
+}
+
+/* Rotating Text */
+.rotating-text {
+  flex: 1;
+  text-align: center;
+  perspective: 1000px;
+}
+
+.rotating-text span {
+  display: inline-block;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #630241;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transform-style: preserve-3d;
+  animation: rotate3D 5s linear infinite;
+}
+
+@keyframes rotate3D {
+  0% {
+    transform: rotateY(0deg);
+  }
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .trailer-with-text {
+    flex-direction: column;
+    align-items: center;
+  }
+  .rotating-text span {
+    font-size: 1.5rem;
+  }
+}

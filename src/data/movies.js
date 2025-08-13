@@ -15,6 +15,7 @@ export const movies = [
     banner: "https://wallsdesk.com/wp-content/uploads/2017/01/Allu-Arjun-Wallpaper-.jpg",
     description: "An action-packed love story featuring Allu Arjun.",
     youtubeTrailerId: "b3Ya6RdGZGc"
+    
   },
   {
     id: 3,

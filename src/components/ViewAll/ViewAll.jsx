@@ -20,6 +20,7 @@ const ViewAll = () => {
     </div>
 <MovieList/>
 
+
     </>
 
   );
